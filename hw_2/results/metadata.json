@@ -1,0 +1,44 @@
+{
+  "source": "https://raw.githubusercontent.com/SmartEngines/RuLexNorm/main/data/RuLexNorm.norm",
+  "sha256": "896a0915301cdc0ccd208550f71f8dd4dd4d15f9b4ecb0f2dd55744eba7f6565",
+  "pool": 6338,
+  "packages": {
+    "pymorphy3": "2.0.3",
+    "pymorphy3-dicts-ru": "2.4.417150.4580142",
+    "razdel": "0.5.0"
+  },
+  "counts": {
+    "real": {
+      "texts": 100,
+      "tokens": 1262,
+      "cyrillic_tokens": 1006
+    },
+    "challenge": {
+      "texts": 30,
+      "tokens": 160,
+      "cyrillic_tokens": 121
+    }
+  },
+  "audit_ids": [
+    "R1024",
+    "R1915",
+    "R205",
+    "R2262",
+    "R2286",
+    "R2922",
+    "R2974",
+    "R3113",
+    "R376",
+    "R4400",
+    "R4493",
+    "R5189",
+    "R5799",
+    "R6025",
+    "R6029",
+    "R6271",
+    "R6388",
+    "R760",
+    "R768",
+    "R828"
+  ]
+}
